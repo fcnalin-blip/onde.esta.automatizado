@@ -259596,6 +259596,16 @@ const CATALOG_DATA = [
     "tp": "JOGOS DO DIA (29/12)"
   },
   {
+    "t": "16:30 - HULL CITY X LEEDS UNITED [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "16:30 - HULL CITY X LEEDS UNITED [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
     "t": "16:30 - TOTTENHAM X BRIGHTON [1]",
     "cat": "CANAIS",
     "tp": "JOGOS DO DIA (29/12)"
@@ -259612,6 +259622,16 @@ const CATALOG_DATA = [
   },
   {
     "t": "17:15 - EVERTON X MANCHESTER CITY [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:15 - SOUTHAMPTON X WEST HAM UNITED [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:15 - SOUTHAMPTON X WEST HAM UNITED [2]",
     "cat": "CANAIS",
     "tp": "JOGOS DO DIA (29/12)"
   },
