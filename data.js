@@ -99938,7 +99938,12 @@ const CATALOG_DATA = [
   {
     "t": "Águas Profundas (2022)",
     "cat": "FILMES",
-    "tp": "Filmes | Suspense"
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Águas Profundas (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Mistério"
   },
   {
     "t": "Águas Profundas (2022)",
@@ -141293,12 +141298,12 @@ const CATALOG_DATA = [
   {
     "t": "O Convite (2026)",
     "cat": "FILMES",
-    "tp": "Filmes | Drama"
+    "tp": "Filmes | Comédia"
   },
   {
     "t": "O Convite (2026)",
     "cat": "FILMES",
-    "tp": "Filmes | Comédia"
+    "tp": "Filmes | Drama"
   },
   {
     "t": "O Convite (2026)",
@@ -153743,7 +153748,17 @@ const CATALOG_DATA = [
   {
     "t": "Digger (2026)",
     "cat": "FILMES",
-    "tp": "Filmes | Cinema/Baixa qualidade"
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Digger (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Digger (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
   },
   {
     "t": "Dinheiro Sujo (2013)",
@@ -181781,9 +181796,249 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Meu Encontro com Golfinhos (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Meu Encontro com Golfinhos (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Meu Encontro com Golfinhos [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Digger [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Unknown [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Batman: A Queda do Morcego - Parte 2 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Batman: A Queda do Morcego - Parte 2 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Animação / Infantil"
+  },
+  {
+    "t": "Batman: A Queda do Morcego - Parte 2 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
+  },
+  {
+    "t": "Batman: A Queda do Morcego - Parte 2 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Aventura"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Reality Shows"
+  },
+  {
+    "t": "Sob Influência: A Coreia das Drogas (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "Celebrity Wheel of Fortune [L] (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "On Cinema [L] (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Pronto-Socorro: Histórias de Emergência [L] (2004)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "St Denis Medical [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Corpos no Porão [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Only Murders in the Building (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Star Plus"
+  },
+  {
+    "t": "Ace of the Diamond [L] (2013)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Celebrity Race Across the World [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Homens da Montanha [L] (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Surgeons: A Matter of Life or Death [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Trato Feito [L] (2009)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Patrulheiros do Alasca [L] (2009)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Parede de Gelo [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "The Price Is Right [L] (1972)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Incident Room [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "HORROR COLLECTOR (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "Magical Explorer (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Eternally Yours (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Making Magic (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "A Certain Dark Item (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Elusive Samurai [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Iroha's Love Runs Across Eras [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Love Bound [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Purple Dahlia (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "First Dates [L] (2013)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "O Rastreador (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "PSYREN (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Os Simpsons (1989)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Disney Plus"
+  },
+  {
+    "t": "Rocky Mountain Wreckers [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Extraordinary Attorney Minami (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "A Noiva da Presilha Dourada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Our Tiny Islands [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Grey's Anatomy (2005)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Have I Got News for You [L] (2024)",
@@ -181921,11 +182176,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Purple Dahlia (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
     "t": "Pego no Pulo: Infiel [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182006,26 +182256,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Ace of the Diamond [L] (2013)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
     "t": "A Parceira Ideal - Good Partner [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182067,11 +182297,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Rob & Romesh Vs [L] (2019)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Price Is Right [L] (1972)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182207,11 +182432,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "My Rival and Me [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "A Certain Dark Item (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182401,11 +182621,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "A Noiva da Presilha Dourada [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Class Clowns [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182541,11 +182756,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Os Simpsons (1989)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Disney Plus"
-  },
-  {
     "t": "Beast Games (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
@@ -182676,19 +182886,9 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Grey's Anatomy (2005)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
     "t": "4 Mulheres e 1 Marido [L] (2010)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Reality Shows"
   },
   {
     "t": "Tyler Perry's Ruthless (2020)",
@@ -182721,11 +182921,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Only Murders in the Building (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Star Plus"
-  },
-  {
     "t": "Catfish Murders [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182746,11 +182941,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Doramas"
   },
   {
-    "t": "Eternally Yours (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
     "t": "Great Hotels Through Time [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182762,11 +182952,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Liao Zhai [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "PSYREN (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182799,11 +182984,6 @@ const CATALOG_DATA = [
     "t": "Tokyo Revengers [L] (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Extraordinary Attorney Minami (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion! (2026) [L] (2026)",
@@ -182931,11 +183111,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Tokyo Revengers (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Outros Streams"
@@ -183057,11 +183232,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "A Night in with Sally Lindsay [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "HORROR COLLECTOR (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183541,11 +183711,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "St Denis Medical [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "A Wild Last Boss Appeared [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183761,11 +183926,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Animes"
   },
   {
-    "t": "Trato Feito [L] (2009)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The Madame Blanc Mysteries [L] (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183841,11 +184001,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Celebrity Race Across the World [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Delegado (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -183881,21 +184036,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Corpos no Porão [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Pronto-Socorro: Histórias de Emergência [L] (2004)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Homens da Montanha [L] (2012)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Percy Jackson e os Olimpianos (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
@@ -183911,17 +184051,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "First Dates [L] (2013)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "You Alone Know Me [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Our Tiny Islands [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183956,11 +184086,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "The Incident Room [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Richard Hammond's Workshop [L] (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183989,11 +184114,6 @@ const CATALOG_DATA = [
     "t": "The Kardashians (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
-  },
-  {
-    "t": "Parede de Gelo [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Que História é Essa, Porchat? (2019)",
@@ -184209,11 +184329,6 @@ const CATALOG_DATA = [
     "t": "Kourtney & Khloé Take the Hamptons [L] (2014)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "O Rastreador (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Murder in Belfast: Sisters Seeking Justice [L] (2026)",
@@ -184681,11 +184796,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Diversas"
   },
   {
-    "t": "Rocky Mountain Wreckers [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Cops [L] (1989)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -184861,11 +184971,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "On Cinema [L] (2012)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "90 Dias Na Cama: Tô na Caça! (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | HBO Max"
@@ -184884,11 +184989,6 @@ const CATALOG_DATA = [
     "t": "Sweet Deceit (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Reality Shows"
-  },
-  {
-    "t": "Celebrity Wheel of Fortune [L] (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Celebrity Gogglebox [L] (2019)",
@@ -188039,11 +188139,6 @@ const CATALOG_DATA = [
     "t": "Doctor X: Mafia in White (2026) (2026)",
     "cat": "SÉRIES",
     "tp": "Series | Dorama"
-  },
-  {
-    "t": "Magical Explorer (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Not Yours (2026) [L] (2026)",
@@ -191996,11 +192091,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Amazon Prime Vídeo"
   },
   {
-    "t": "The Elusive Samurai [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Hanaori-san Still Wants to Fight in the Next Life (2026) (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Crunchyroll"
@@ -194442,11 +194532,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "All American [L] (2018)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Patrulheiros do Alasca [L] (2009)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -259501,23 +259586,43 @@ const CATALOG_DATA = [
     "tp": "24H INFANTIS/DESENHOS"
   },
   {
-    "t": "15:00 - CS MARÍTIMO X SC BRAGA [1]",
+    "t": "15:00 - WREXHAM X BLACKBURN ROVERS [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (28/12)"
+    "tp": "JOGOS DO DIA (29/12)"
   },
   {
-    "t": "15:00 - CS MARÍTIMO X SC BRAGA [2]",
+    "t": "15:00 - WREXHAM X BLACKBURN ROVERS [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (28/12)"
+    "tp": "JOGOS DO DIA (29/12)"
   },
   {
-    "t": "17:45 - FC PORTO X CD NACIONAL [1]",
+    "t": "16:30 - TOTTENHAM X BRIGHTON [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (28/12)"
+    "tp": "JOGOS DO DIA (29/12)"
   },
   {
-    "t": "17:45 - FC PORTO X CD NACIONAL [2]",
+    "t": "16:30 - TOTTENHAM X BRIGHTON [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (28/12)"
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:15 - EVERTON X MANCHESTER CITY [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:15 - EVERTON X MANCHESTER CITY [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:45 - BENFICA X SPORTING CP [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
+  },
+  {
+    "t": "17:45 - BENFICA X SPORTING CP [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (29/12)"
   }
 ];
