@@ -176936,6 +176936,11 @@ const CATALOG_DATA = [
     "tp": "Filmes | Documentários"
   },
   {
+    "t": "Fair City [L] (1989)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
     "t": "Viagem Escolar: Fui parar num Grupo que Não sou Próximo [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180022,11 +180027,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Match of the Day [L] (1964)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Fair City [L] (1989)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
