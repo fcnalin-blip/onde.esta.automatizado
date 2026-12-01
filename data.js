@@ -177211,14 +177211,49 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Minha Primeira Namorada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Minha Primeira Namorada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Minha Primeira Namorada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
   },
   {
-    "t": "The Wolves of Real Estate: The Alexander Brothers [L] (2026)",
+    "t": "Chicago P.D.: Distrito 21 (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "TANK CHAIR [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "A Noiva da Presilha Dourada [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Scene of the Crime [L] (1970)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
   },
   {
     "t": "The Block [L] (2003)",
@@ -177226,7 +177261,72 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
+    "t": "Uncle's Obsession with Cute Things (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
     "t": "Mortimer & Whitehouse: Gone Fishing [L] (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Australia Shore (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Paramount"
+  },
+  {
+    "t": "Avisa Lá Que Eu Vou (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Germany Shore (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Paramount"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "Largados e Pelados Brasil (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "Gogglebox Australia [L] (2015)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Live To Farm [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Reality Shows"
+  },
+  {
+    "t": "Fingida (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Collect & Praise [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Trinity (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "The Wolves of Real Estate: The Alexander Brothers [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -177451,11 +177551,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "A Noiva da Presilha Dourada [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "A Mesa Final (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -177636,19 +177731,9 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Chicago P.D.: Distrito 21 (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
     "t": "Amor Disfarçado (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
-  },
-  {
-    "t": "Germany Shore (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Paramount"
   },
   {
     "t": "Até que se Prove o Contrário [L] (2022)",
@@ -177659,16 +177744,6 @@ const CATALOG_DATA = [
     "t": "Lei & Ordem: Unidade de Vítimas Especiais (1999)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Avisa Lá Que Eu Vou (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Live To Farm [L] (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Destino Paranormal [L] (2008)",
@@ -177859,11 +177934,6 @@ const CATALOG_DATA = [
     "t": "Os Sete Cavaleiros do Reino Marronnier [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
-  },
-  {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
   },
   {
     "t": "Re:ZERO -Starting Life in Another World-",
@@ -178511,11 +178581,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Doramas"
   },
   {
-    "t": "Fingida (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
     "t": "12 12 12 (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
@@ -178554,11 +178619,6 @@ const CATALOG_DATA = [
     "t": "Aeroporto: Área Restrita (2017)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Reality Shows"
   },
   {
     "t": "Stick (2025)",
@@ -180781,11 +180841,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Scene of the Crime [L] (1970)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Panorama BBC [L] (1953)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180804,11 +180859,6 @@ const CATALOG_DATA = [
     "t": "Arcanjo Renegado (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Australia Shore (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Paramount"
   },
   {
     "t": "Michael Jackson: O Julgamento (2026)",
@@ -181071,11 +181121,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Uncle's Obsession with Cute Things (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Jonestown: Terror in the Jungle [L] (2018)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -181179,11 +181224,6 @@ const CATALOG_DATA = [
     "t": "9-1-1 [L] (2018)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Largados e Pelados Brasil (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | HBO Max"
   },
   {
     "t": "Amigos de Longa Data (2024) (2024)",
@@ -181981,22 +182021,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Chasing Coffee [L] (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "A Remarkable Place to Die [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Gogglebox Australia [L] (2015)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182009,11 +182039,6 @@ const CATALOG_DATA = [
     "t": "VisionQuest (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
-  },
-  {
-    "t": "TANK CHAIR [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Unknown Serial Killers of America [L] (2025)",
