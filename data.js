@@ -177226,9 +177226,119 @@ const CATALOG_DATA = [
     "tp": "Filmes | Romance"
   },
   {
+    "t": "My First Love (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "My First Love (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "My First Love (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "O Legado do Apocalipse (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "O Legado do Apocalipse (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
+  },
+  {
+    "t": "O Legado do Apocalipse (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Amphibi-Man [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Dead Dollar [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Wolf Moon Rising [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Night Driver [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Trust Me, I'm a Doctor [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Walking Red Flag [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Ice Bros [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Georgie e Mandy: Seu Primeiro Casamento [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Murder on Trial [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Re:ZERO -Starting Life in Another World-",
+    "cat": "SÉRIES",
+    "tp": "Séries | Crunchyroll"
+  },
+  {
+    "t": "The Chosen: Os Escolhidos (2019)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "Ace of the Diamond [L] (2013)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Segurança Nacional (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Black Clover (2017)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "O Novato (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
+  },
+  {
+    "t": "Chicago Fire: Heróis Contra o Fogo (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Chicago P.D.: Distrito 21 (2014)",
@@ -177431,11 +177541,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Georgie e Mandy: Seu Primeiro Casamento [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Frontline [L] (1983)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -177444,11 +177549,6 @@ const CATALOG_DATA = [
     "t": "Grey's Anatomy (2005)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Murder on Trial [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Terra Amarga (2018)",
@@ -177781,11 +177881,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Animes"
   },
   {
-    "t": "Chicago Fire: Heróis Contra o Fogo (2012)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
     "t": "Os Julgamentos de Karen Read (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
@@ -177934,11 +178029,6 @@ const CATALOG_DATA = [
     "t": "Os Sete Cavaleiros do Reino Marronnier [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
-  },
-  {
-    "t": "Re:ZERO -Starting Life in Another World-",
-    "cat": "SÉRIES",
-    "tp": "Séries | Crunchyroll"
   },
   {
     "t": "Esquadrão UFO (2026)",
@@ -178444,11 +178534,6 @@ const CATALOG_DATA = [
     "t": "Pecados e Rosas (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Turcas"
-  },
-  {
-    "t": "Black Clover (2017)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Haikyu (2014)",
@@ -181201,11 +181286,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Chosen: Os Escolhidos (2019)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Netflix"
-  },
-  {
     "t": "Hudson & Rex (2019)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -182044,11 +182124,6 @@ const CATALOG_DATA = [
     "t": "Unknown Serial Killers of America [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Ace of the Diamond [L] (2013)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "True Crime Story [L] (2021)",
@@ -187764,11 +187839,6 @@ const CATALOG_DATA = [
     "t": "Isabel Raad: Behind the Curtains [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "O Novato (2018)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Sandi's Ireland: A Literary Journey [L] (2026)",
@@ -245084,11 +245154,6 @@ const CATALOG_DATA = [
     "t": "NASCAR: Velocidade Máxima",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
-  },
-  {
-    "t": "Segurança Nacional (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Tonight [L] (1999)",
