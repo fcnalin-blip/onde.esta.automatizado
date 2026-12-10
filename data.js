@@ -178401,6 +178401,11 @@ const CATALOG_DATA = [
     "tp": "Filmes | Documentários"
   },
   {
+    "t": "Richard Hammond's Workshop [L] (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
     "t": "Dragon Ball Super: Beerus (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
@@ -178469,11 +178474,6 @@ const CATALOG_DATA = [
     "t": "Parede de Gelo [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
-  },
-  {
-    "t": "Richard Hammond's Workshop [L] (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Que História é Essa, Porchat? (2019)",
