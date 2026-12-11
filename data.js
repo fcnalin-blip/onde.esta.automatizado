@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "10/12/2026";
+const CATALOG_UPDATED = "11/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -178396,9 +178396,274 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Death Before Dawn [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Adam Disturbed a Bird [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Prahaar: The Untold Story of Ujjwal Nikam [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Sketch [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Jinx [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "I Want Your Sex (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "I Want Your Sex (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "I Want Your Sex (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "I Want Your Sex (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Mistério"
+  },
+  {
+    "t": "Droid House [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "American Ripper Unleashed [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Tight Lettuce [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Grin [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Cek Khodam [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "A Burial [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Aaram [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Christmas from the Heart [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Itllu Arjuna [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "A Virada: Ignição da Alma [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Jean-Michel Basquiat (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Jean-Michel Basquiat (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Jean-Michel Basquiat [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Em Nome de Outro (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Em Nome de Outro (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Em Nome de Outro [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Dexter: Ressurreição (2025)",
+    "cat": "SÉRIES",
+    "tp": "TOP 10 DA SEMANA"
+  },
+  {
+    "t": "Estranho: Contos de Junji Ito para Noites Intranquilas [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Mark Rober: CrunchLabs [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "First Dates [L] (2013)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Watch What Happens Live with Andy Cohen [L] (2009)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "You Alone Know Me [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Our Tiny Islands [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "LOL: Last One Laughing - Norway - Halloween Special [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Taskmaster Norway [L] (2019)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Top Models [L] (1987)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Derbyshire Auction House [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Cause of Death [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "LOL: Last One Laughing - Denmark - Halloween Special [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Beavis e Butt-Head [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "Timberlake [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Big Brother [L] (2000)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Noturno (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Awkwafina - A Cozinheira Improvável [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "O Assassinato de JonBenét Ramsey (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "The Incident Room [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Price Is Right [L] (1972)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Iceblade Sorcerer Shall Rule the World [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Loveless Heroine [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Late Night with Seth Meyers [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Real Housewives of New York City [L] (2008)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
   },
   {
     "t": "Richard Hammond's Workshop [L] (2021)",
@@ -178461,11 +178726,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Disney Plus"
   },
   {
-    "t": "Top Models [L] (1987)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Let's Make a Deal [L] (2009)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178479,11 +178739,6 @@ const CATALOG_DATA = [
     "t": "Que História é Essa, Porchat? (2019)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Big Brother [L] (2000)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Mickey and Minnie's Holiday Songs: Christmas [L] (2025)",
@@ -178506,27 +178761,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Globoplay"
   },
   {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
     "t": "Harry Potter: Bruxos da Confeitaria [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "Pablo e Luisao (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
   },
@@ -178816,11 +179056,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Star Plus"
   },
   {
-    "t": "Beavis e Butt-Head [L] (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Amy e Tammy: Irmãs Contra o Peso [L] (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178961,22 +179196,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Late Night with Seth Meyers [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Trauma: My Broken Brain [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Price Is Right [L] (1972)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Watch What Happens Live with Andy Cohen [L] (2009)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -179401,11 +179621,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Estranho: Contos de Junji Ito para Noites Intranquilas [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Percy Jackson e os Olimpianos (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
@@ -179424,11 +179639,6 @@ const CATALOG_DATA = [
     "t": "Em Dezembro Chegavam as brisas (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
-  },
-  {
-    "t": "Dexter: Ressurreição (2025)",
-    "cat": "SÉRIES",
-    "tp": "TOP 10 DA SEMANA"
   },
   {
     "t": "Vídeos Paranormais [L] (2019)",
@@ -179467,16 +179677,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Global Eye [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Noturno (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
-    "t": "Awkwafina - A Cozinheira Improvável [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180156,22 +180356,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Iceblade Sorcerer Shall Rule the World [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "The Yorkshire Vet [L] (2015)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "America's Test Kitchen From Cook's Illustrated [L] (2001)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Taskmaster Norway [L] (2019)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182741,11 +182931,6 @@ const CATALOG_DATA = [
     "tp": "Series | Dorama"
   },
   {
-    "t": "The Incident Room [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Make Me Tingle [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182771,17 +182956,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Derbyshire Auction House [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Winter [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Cause of Death [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182872,11 +183047,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "As Mães dos Pinguins [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Real Housewives of New York City [L] (2008)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -255501,33 +255671,53 @@ const CATALOG_DATA = [
     "tp": "24H INFANTIS/DESENHOS"
   },
   {
-    "t": "14:30 - DIRIYAH X AL-FAYHA [1]",
+    "t": "11:50 - AL-KHOLOOD X AL-HILAL [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
   },
   {
-    "t": "14:30 - DIRIYAH X AL-FAYHA [2]",
+    "t": "11:50 - AL-KHOLOOD X AL-HILAL [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
   },
   {
-    "t": "19:00 - SÃO PAULO (F) X PALMEIRAS (F) [1]",
+    "t": "14:30 - AL-ITTIHAD X AL-AHLI [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
   },
   {
-    "t": "19:00 - SÃO PAULO (F) X PALMEIRAS (F) [2]",
+    "t": "14:30 - AL-ITTIHAD X AL-AHLI [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
   },
   {
-    "t": "17:00 - LEICESTER X SHEFFIELD WEDNESDAY [1]",
+    "t": "16:30 - HAMBURGER SV X SCHALKE 04 [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
   },
   {
-    "t": "17:00 - LEICESTER X SHEFFIELD WEDNESDAY [2]",
+    "t": "16:30 - HAMBURGER SV X SCHALKE 04 [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (10/12)"
+    "tp": "JOGOS DO DIA (11/12)"
+  },
+  {
+    "t": "16:45 - UDINESE X FROSINONE [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (11/12)"
+  },
+  {
+    "t": "16:45 - UDINESE X FROSINONE [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (11/12)"
+  },
+  {
+    "t": "17:00 - BOLTON X WREXHAM [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (11/12)"
+  },
+  {
+    "t": "17:00 - BOLTON X WREXHAM [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (11/12)"
   }
 ];
