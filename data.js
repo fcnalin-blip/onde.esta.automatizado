@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "11/12/2026";
+const CATALOG_UPDATED = "12/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -178521,9 +178521,404 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Dia Ruim (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Dia Ruim (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Dia Ruim [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Em Ondas [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Bolão da Firma (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Bolão da Firma (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Cinema TV"
+  },
+  {
+    "t": "Bolão da Firma (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "O Assobiador (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "O Assobiador (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Mistério"
+  },
+  {
+    "t": "O Assobiador (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "O Assobiador (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "O Assobiador [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Red Snow [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Path of Titans 4 - DUCK DYNASTY [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "I Want to Be Like You [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Black Burns Fast [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "the eternal sunshine tour [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Canine Royale [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "A Very Evergreen Christmas [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Fio Mortal [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Noite Ainda Mais Infeliz - QUALIDADE CINEMA (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Cinema/Baixa qualidade"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Por Você (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas"
+  },
+  {
+    "t": "Viagem Escolar: Fui parar num Grupo que Não sou Próximo [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Top Models [L] (1987)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Strike (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "O Amante do Ceifador [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Not Yours [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Our First Love [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Joia Sagrada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Late Night with Seth Meyers [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Yorkshire Vet [L] (2015)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "A Queda de El Mayo [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Voz da Consciência (2024) (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Espada e Silêncio [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Tonight Show com Jimmy Fallon [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Real Housewives of Salt Lake City [L] (2020)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "NOVA [L] (1974)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Nature [L] (1982)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Garfield [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Celebrity Race Across the World [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Só Acontece na Flórida. [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Delegado (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Presente (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Andrew Tate: Toxic Empire [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Daily Show com Trevor Noah [L] (1996)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Eternally Yours (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Austrália Shore [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Love Island Australia [L] (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "NTSF:SD:SUV:: [L] (2011)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "A Noiva da Presilha Dourada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Survivor [L] (2000)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Bangers & Cash: Restoring Classics [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "LOL: Last One Laughing Québec - Halloween Special [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "Political Lupin (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Os Dez Bravos de Sanada (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "O Mistério dos 10 (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Ben-Hur: A Série (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "South Park (1997)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Paramount"
+  },
+  {
+    "t": "Crime Night! [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Celebrity Traitors: Uncloaked [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Corpos no Porão [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Pronto-Socorro: Histórias de Emergência [L] (2004)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Beyond the Gates [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Homens da Montanha [L] (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Class Clowns [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Archive X: Unexplained Phenomena [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Crow Club (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Series | Dorama"
+  },
+  {
+    "t": "LOST10 [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "My Rival and Me [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Chef de Alto Nivel (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Casamento às Cegas: África do Sul (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "O Espetáculo Vai Começar (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "Percy Jackson e os Olimpianos (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Disney Plus"
+  },
+  {
+    "t": "Tulsa King (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Paramount"
+  },
+  {
+    "t": "Yellowjackets (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Outros Streams"
+  },
+  {
+    "t": "MasterChef: Profissionais (2016)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Dexter: Ressurreição (2025)",
@@ -178571,11 +178966,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Top Models [L] (1987)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The Derbyshire Auction House [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178596,16 +178986,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
-  },
-  {
     "t": "Timberlake [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178619,11 +178999,6 @@ const CATALOG_DATA = [
     "t": "Noturno (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
-  },
-  {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
   },
   {
     "t": "Awkwafina - A Cozinheira Improvável [L] (2026)",
@@ -178656,11 +179031,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Late Night with Seth Meyers [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The Real Housewives of New York City [L] (2008)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178689,11 +179059,6 @@ const CATALOG_DATA = [
     "t": "Nove às Seis (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
-  },
-  {
-    "t": "The Tonight Show com Jimmy Fallon [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Hate Me Love Me [L] (2026)",
@@ -178756,11 +179121,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Chef de Alto Nivel (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
     "t": "Harry Potter: Bruxos da Confeitaria [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178804,16 +179164,6 @@ const CATALOG_DATA = [
     "t": "Rauls (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
-  },
-  {
-    "t": "The Daily Show com Trevor Noah [L] (1996)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "A Noiva da Presilha Dourada [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "The Golden Life [L] (2026)",
@@ -179016,11 +179366,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Paramount"
   },
   {
-    "t": "Beyond the Gates [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "12 12 12 (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
@@ -179034,11 +179379,6 @@ const CATALOG_DATA = [
     "t": "The Elite: Army Rangers (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Paramount"
-  },
-  {
-    "t": "Eternally Yours (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Flores e Esperanca (2025)",
@@ -179321,22 +179661,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Amazon Prime Vídeo"
   },
   {
-    "t": "Our First Love [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Tamed [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "The Scent of Karma [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Espada e Silêncio [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -179431,21 +179761,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Viagem Escolar: Fui parar num Grupo que Não sou Próximo [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Not Yours [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "O Amante do Ceifador [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The Perfect Lie (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -179454,16 +179769,6 @@ const CATALOG_DATA = [
     "t": "Sócrates Brasileiro (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Presente (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
-    "t": "Delegado (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "FBI [L] (2018)",
@@ -179531,24 +179836,9 @@ const CATALOG_DATA = [
     "tp": "Séries | Animes"
   },
   {
-    "t": "Só Acontece na Flórida. [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Voz da Consciência (2024) (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
     "t": "My Ex's Wedding [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Ben-Hur: A Série (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Os Dez Bravos de Sanada - Shadows of the Ten Ninja [L] (2026)",
@@ -179556,39 +179846,9 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "LOST10 [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "MasterChef: Profissionais (2016)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "The Crow Club (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Series | Dorama"
-  },
-  {
-    "t": "O Mistério dos 10 (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
-    "t": "My Rival and Me [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Meu Casamento Feliz [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Doramas"
-  },
-  {
-    "t": "Political Lupin (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Halloween Bakeshop [L] (2025)",
@@ -179611,29 +179871,9 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Casamento às Cegas: África do Sul (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Netflix"
-  },
-  {
     "t": "Minha Amada: A Essência do Desejo (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
-  },
-  {
-    "t": "Percy Jackson e os Olimpianos (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Disney Plus"
-  },
-  {
-    "t": "Yellowjackets (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Outros Streams"
-  },
-  {
-    "t": "Tulsa King (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Paramount"
   },
   {
     "t": "Em Dezembro Chegavam as brisas (2026)",
@@ -179829,11 +180069,6 @@ const CATALOG_DATA = [
     "t": "Bob Esponja [L] (1999)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Os Dez Bravos de Sanada (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Netflix"
   },
   {
     "t": "The Walking Dead: Dead City (2023)",
@@ -180106,11 +180341,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "South Park (1997)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Paramount"
-  },
-  {
     "t": "A Ilha do Tesouro [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180356,17 +180586,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Yorkshire Vet [L] (2015)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "America's Test Kitchen From Cook's Illustrated [L] (2001)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Class Clowns [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180377,11 +180597,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Private Eyes West Coast (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Real Housewives of Salt Lake City [L] (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180402,11 +180617,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Scariest House in America [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Bangers & Cash: Restoring Classics [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180499,11 +180709,6 @@ const CATALOG_DATA = [
     "t": "Outlander: Blood of My Blood (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
-  },
-  {
-    "t": "The Celebrity Traitors: Uncloaked [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "ODB: Wu Tang Forever [L] (2024)",
@@ -182866,11 +183071,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "NOVA [L] (1974)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Big Brother: The Group Chat [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182881,22 +183081,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Survivor [L] (2000)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Archive X: Unexplained Phenomena [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Ligadas por um Serial Killer [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Homens da Montanha [L] (2012)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182947,11 +183132,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Belzebubs [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Crime Night! [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183986,11 +184166,6 @@ const CATALOG_DATA = [
     "tp": "Series | Dorama"
   },
   {
-    "t": "Por Você (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas"
-  },
-  {
     "t": "A Moreninha (1975)",
     "cat": "SÉRIES",
     "tp": "Novelas | Globo"
@@ -184994,11 +185169,6 @@ const CATALOG_DATA = [
     "t": "American Hostage (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
-  },
-  {
-    "t": "Corpos no Porão [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Cooking with the Stars [L] (2021)",
@@ -221446,11 +221616,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Globoplay"
   },
   {
-    "t": "Strike (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | HBO Max"
-  },
-  {
     "t": "The Devil Punisher [L] (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Doramas"
@@ -255671,53 +255836,293 @@ const CATALOG_DATA = [
     "tp": "24H INFANTIS/DESENHOS"
   },
   {
-    "t": "11:50 - AL-KHOLOOD X AL-HILAL [1]",
+    "t": "11:00 - CAGLIARI X VENEZIA [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "11:50 - AL-KHOLOOD X AL-HILAL [2]",
+    "t": "11:00 - CAGLIARI X VENEZIA [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "14:30 - AL-ITTIHAD X AL-AHLI [1]",
+    "t": "11:00 - FERROVIÁRIA-SP (F) X RB BRAGANTINO (F) [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "14:30 - AL-ITTIHAD X AL-AHLI [2]",
+    "t": "11:00 - FERROVIÁRIA-SP (F) X RB BRAGANTINO (F) [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "16:30 - HAMBURGER SV X SCHALKE 04 [1]",
+    "t": "11:30 - 1. FC KÖLN X RB LEIPZIG [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "16:30 - HAMBURGER SV X SCHALKE 04 [2]",
+    "t": "11:30 - 1. FC KÖLN X RB LEIPZIG [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "16:45 - UDINESE X FROSINONE [1]",
+    "t": "11:30 - BORUSSIA DORTMUND X FC AUGSBURG [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "16:45 - UDINESE X FROSINONE [2]",
+    "t": "11:30 - BORUSSIA DORTMUND X FC AUGSBURG [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "17:00 - BOLTON X WREXHAM [1]",
+    "t": "12:00 - FULHAM X BRENTFORD [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
   },
   {
-    "t": "17:00 - BOLTON X WREXHAM [2]",
+    "t": "12:00 - FULHAM X BRENTFORD [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (11/12)"
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - LIVERPOOL X LEEDS UNITED [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - LIVERPOOL X LEEDS UNITED [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:15 - PSG X PARIS FC [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:15 - PSG X PARIS FC [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:00 - LECCE X SASSUOLO [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:00 - LECCE X SASSUOLO [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:00 - PALMEIRAS X MAMELODI SUNDOWNS [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:00 - PALMEIRAS X MAMELODI SUNDOWNS [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - MANCHESTER CITY X CHELSEA [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - MANCHESTER CITY X CHELSEA [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - COMO X BOLOGNA [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - COMO X BOLOGNA [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "19:00 - ROSARIO CENTRAL X RIVER PLATE [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "19:00 - ROSARIO CENTRAL X RIVER PLATE [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "09:30 - STOKE CITY X WEST BROM [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "09:30 - STOKE CITY X WEST BROM [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:00 - EYUPSPOR X GALATASARAY [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:00 - EYUPSPOR X GALATASARAY [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - AL-NASSR X AL SHABAB [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - AL-NASSR X AL SHABAB [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:30 - GIL VICENTE X SPORTING CP [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:30 - GIL VICENTE X SPORTING CP [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "09:30 - CHELSEA (F) X LONDON CITY LIONESSES (F) [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "09:30 - CHELSEA (F) X LONDON CITY LIONESSES (F) [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "10:00 - LEVANTE X DEPORTIVO ALAVÉS [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "10:00 - LEVANTE X DEPORTIVO ALAVÉS [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - CHARLTON X SWANSEA CITY [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - CHARLTON X SWANSEA CITY [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - IPSWICH TOWN X NEWCASTLE [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:00 - IPSWICH TOWN X NEWCASTLE [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:15 - VILLARREAL X RAYO VALLECANO [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "12:15 - VILLARREAL X RAYO VALLECANO [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:15 - CESENA X PALERMO [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "13:15 - CESENA X PALERMO [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - MÁLAGA X BARCELONA [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "14:30 - MÁLAGA X BARCELONA [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - NICE X LENS [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - NICE X LENS [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - ANGERS X STRASBOURG [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - ANGERS X STRASBOURG [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - BREST X TROYES [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - BREST X TROYES [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - LE HAVRE X LE MANS [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "16:45 - LE HAVRE X LE MANS [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:00 - FERROVIÁRIA-SP (F) X FLUMINENSE (F) [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:00 - FERROVIÁRIA-SP (F) X FLUMINENSE (F) [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:00 - REAL BETIS X RACING SANTANDER [1]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
+  },
+  {
+    "t": "17:00 - REAL BETIS X RACING SANTANDER [2]",
+    "cat": "CANAIS",
+    "tp": "JOGOS DO DIA (12/12)"
   }
 ];
