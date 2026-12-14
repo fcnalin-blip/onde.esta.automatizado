@@ -178651,9 +178651,24 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Derek vs Derek [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Grey's Anatomy (2005)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
+  },
+  {
+    "t": "Os Simpsons (1989)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Disney Plus"
   },
   {
     "t": "Unbelievable Moments Caught on Camera [L] (2016)",
@@ -179796,11 +179811,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Grey's Anatomy (2005)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
     "t": "90 Dias: Tô na Caça! [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180202,11 +180212,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Tudo e Justo (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Disney Plus"
-  },
-  {
-    "t": "Os Simpsons (1989)",
     "cat": "SÉRIES",
     "tp": "Séries | Disney Plus"
   },
