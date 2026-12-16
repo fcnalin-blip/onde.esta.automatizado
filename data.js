@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "14/12/2026";
+const CATALOG_UPDATED = "16/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -45981,7 +45981,12 @@ const CATALOG_DATA = [
     "tp": "Filmes | Documentários"
   },
   {
-    "t": "Mensagem Para a Humanidade",
+    "t": "Mensagem Para a Humanidade (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2023"
+  },
+  {
+    "t": "Mensagem Para a Humanidade (2023)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
   },
@@ -177378,7 +177383,22 @@ const CATALOG_DATA = [
   {
     "t": "Tigre de Papel (2026)",
     "cat": "FILMES",
-    "tp": "Filmes | Cinema/Baixa qualidade"
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Tigre de Papel (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Crime"
+  },
+  {
+    "t": "Tigre de Papel (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Tigre de Papel (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
   },
   {
     "t": "Paradise Lost (2026)",
@@ -178656,9 +178676,804 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Take Me Home [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Não Existem Anjos Negros (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Não Existem Anjos Negros (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Sua Mãe, Sua Mãe, Sua Mãe (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Sua Mãe, Sua Mãe, Sua Mãe (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Sua Mãe, Sua Mãe, Sua Mãe (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Crime"
+  },
+  {
+    "t": "Sua Mãe, Sua Mãe, Sua Mãe (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Sua Mãe, Sua Mãe, Sua Mãe [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Champs (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "The Champs (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "The Champs (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "The Champs [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "DOC: OS CAMPEÕES DA DÉCADA - BDA 10 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "DOC: OS CAMPEÕES DA DÉCADA - BDA 10 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "DOC: OS CAMPEÕES DA DÉCADA - BDA 10 [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Hershey (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Hershey (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Hershey (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | História"
+  },
+  {
+    "t": "Hershey (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "Hershey [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Primavera (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "Primavera (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | História"
+  },
+  {
+    "t": "Primavera (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Primavera (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Música"
+  },
+  {
+    "t": "Primavera [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Gloria Steinem: Últimas Palavras [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Psicopata Vitoriana [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Os Campeões (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Os Campeões (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Os Campeões (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Os Campeões [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Vai Melhorar (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Um Segredo Mágico (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "Um Segredo Mágico (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Animação / Infantil"
+  },
+  {
+    "t": "Um Segredo Mágico (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Fantasia/Ficção"
+  },
+  {
+    "t": "Um Segredo Mágico (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Família"
+  },
+  {
+    "t": "Um Segredo Mágico [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Rua Ataléia (2021)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Rua Ataléia (2021)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "O Menino e o Panda (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "O Menino e o Panda (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Família"
+  },
+  {
+    "t": "O Menino e o Panda (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Aventura"
+  },
+  {
+    "t": "O Menino e o Panda [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Nas Asas da Pan Am (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "A Mulher de Azul [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Agente Jack [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Siren: The Voices of Shelley Beattie [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Inshallah, um Menino! [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Quero que me banquem [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Durazno sangrando [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Esa semana juntos [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Eu Sou o Rocky [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Acampamento de Verão [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Mensagem Para a Humanidade [L] (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Eu Fui Assistente do Eduardo Coutinho (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2023"
+  },
+  {
+    "t": "Eu Fui Assistente do Eduardo Coutinho (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "One for the Road [L] (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Cavaram Uma Cova No Meu Coração (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Psicopata Vitoriana (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Psicopata Vitoriana (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Psicopata Vitoriana (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "O Doce Sal dos Seus Fadigosos Lábios (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "O Doce Sal dos Seus Fadigosos Lábios (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "O Doce Sal dos Seus Fadigosos Lábios (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Misgivings [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Ninguém Sai Vivo Daqui (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Ninguém Sai Vivo Daqui (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Ninguém Sai Vivo Daqui (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "The Evil Light [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Noites de alface (2021)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Oregano: The Failure Family [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Sofia Foi (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Sofia Foi (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Tu forma de ver el mundo [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "La Madone [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Meu Casamento Feliz [L] (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Horror Family [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Marco: A Verdade Inventada (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Marco: A Verdade Inventada (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Marco: A Verdade Inventada (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | História"
+  },
+  {
+    "t": "Marco: A Verdade Inventada [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Todos Fazem Isso (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Todos Fazem Isso (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Crime"
+  },
+  {
+    "t": "Todos Fazem Isso [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "O Último Batedor de Carteiras [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Spider [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Return to Santa (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Return to Santa (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "Return to Santa (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Return to Santa (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Cinema TV"
+  },
+  {
+    "t": "Return to Santa [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "A Season of Promises (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "A Season of Promises (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "A Season of Promises (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Cinema TV"
+  },
+  {
+    "t": "A Season of Promises (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Juvenal e o Dragão (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Juvenal e o Dragão (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Animação / Infantil"
+  },
+  {
+    "t": "Vamos Falar de Menopausa (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Vamos Falar de Menopausa (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Oi, Papai [L] (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Vamos Falar de Menopausa [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Prazer em Conhecer (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Pulmão de Pedra (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2023"
+  },
+  {
+    "t": "Toda a Beleza e Dor (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Toda a Beleza e Dor [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Memories of Evil [L] (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Paranorías: The Lost Files of Dr. Romanoski [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "3 Obás de Xangô (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "3 Obás de Xangô (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Mi mejor escena [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Karla (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "Karla (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Karla [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Os Crentes (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Os Crentes (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Uma Pitada de Açúcar (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Uma Pitada de Açúcar (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Uma Pitada de Açúcar [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Soul Patrol [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "As Good As Dead 2 [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Late Night with Seth Meyers [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Family Secrets [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Bad Monkey (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Golden State Killer: Unmasking a Monster [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Maxton Hall - O mundo entre nós (2024)",
+    "cat": "SÉRIES",
+    "tp": "TOP 10 DA SEMANA"
+  },
+  {
+    "t": "Avisa Lá Que Eu Vou (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Stick (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Red River (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "DARK MACHINE THE ANIMATION [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Have I Got News for You [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Real Housewives of Orange County [L] (2006)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Cold Sato-san is Only Sweet to Me (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Traitors [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Tonight Show com Jimmy Fallon [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Universal Basic Guys [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Melodia de Amor [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Harry Potter: Bruxos da Confeitaria",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "The Daily Show com Trevor Noah [L] (1996)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Tyler Perry's Ruthless (2020)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Abbott Elementary [L] (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Pablo & Luisão (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Estado de Fúria [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "JoJo's Bizarre Adventure (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "PSYREN (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Crunchyroll"
+  },
+  {
+    "t": "Ultraman Teo (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Love Island Australia [L] (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Sunshine Girls (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Reality Shows"
+  },
+  {
+    "t": "A Noiva da Presilha Dourada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Party [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Shaun Micallef's Origin Odyssey [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Only Murders in the Building (2021)",
+    "cat": "SÉRIES",
+    "tp": "TOP 10 DA SEMANA"
+  },
+  {
+    "t": "Oobah Butler: Trapaças por um Futuro Melhor [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Strike (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "This Old House [L] (1979)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
   },
   {
     "t": "Grey's Anatomy (2005)",
@@ -178701,17 +179516,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Globoplay"
   },
   {
-    "t": "The Party [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Os Simpsons [L] (1989)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Love Island Australia [L] (2018)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -178881,11 +179686,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
-  },
-  {
     "t": "Devils' Crest [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
@@ -178951,11 +179751,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Diversas"
   },
   {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
     "t": "Classic Movies: The Story Of [L] (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -178964,11 +179759,6 @@ const CATALOG_DATA = [
     "t": "Gary Medel: Coração de Pitbull [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
   },
   {
     "t": "Por Você (2026) (2026)",
@@ -178981,22 +179771,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Strike (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | HBO Max"
-  },
-  {
     "t": "O Amante do Ceifador [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "Not Yours [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Late Night with Seth Meyers [L] (2014)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -179014,11 +179794,6 @@ const CATALOG_DATA = [
     "t": "Voz da Consciência (2024) (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "The Tonight Show com Jimmy Fallon [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "The Real Housewives of Salt Lake City [L] (2020)",
@@ -179061,11 +179836,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Daily Show com Trevor Noah [L] (1996)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Eternally Yours (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -179077,11 +179847,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "NTSF:SD:SUV:: [L] (2011)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "A Noiva da Presilha Dourada [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -179326,11 +180091,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Melodia de Amor [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Nove às Seis (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -179414,11 +180174,6 @@ const CATALOG_DATA = [
     "t": "Dandivine [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
-  },
-  {
-    "t": "Universal Basic Guys [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "It's Just Business [L] (2026)",
@@ -179561,21 +180316,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Animes"
   },
   {
-    "t": "Maxton Hall - O mundo entre nós (2024)",
-    "cat": "SÉRIES",
-    "tp": "TOP 10 DA SEMANA"
-  },
-  {
-    "t": "Stick (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
-    "t": "Bad Monkey (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
     "t": "Onde Está a Wanda?",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
@@ -179584,16 +180324,6 @@ const CATALOG_DATA = [
     "t": "Germany Shore (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Paramount"
-  },
-  {
-    "t": "Avisa Lá Que Eu Vou (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Tyler Perry's Ruthless (2020)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "9-1-1: Nashville (2025)",
@@ -179609,11 +180339,6 @@ const CATALOG_DATA = [
     "t": "Last Week Tonight with John Oliver [L] (2014)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "DARK MACHINE THE ANIMATION [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Marshals: Uma História de Yellowstone (2026)",
@@ -179639,16 +180364,6 @@ const CATALOG_DATA = [
     "t": "Flores e Esperanca (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
-  },
-  {
-    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Reality Shows"
-  },
-  {
-    "t": "Only Murders in the Building (2021)",
-    "cat": "SÉRIES",
-    "tp": "TOP 10 DA SEMANA"
   },
   {
     "t": "Amy e Tammy: Irmãs Contra o Peso [L] (2020)",
@@ -179677,11 +180392,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Amor, Doce Amor [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Abbott Elementary [L] (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -179737,11 +180447,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Storyville [L] (1997)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Oobah Butler: Trapaças por um Futuro Melhor [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180331,11 +181036,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Crunchyroll"
   },
   {
-    "t": "Have I Got News for You [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "As a Reincarnated Aristocrat Ill Use My Appraisal Skill to Rise in the World [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180716,11 +181416,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "This Old House [L] (1979)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "JoJo's Bizarre Adventure [L] (1993)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
@@ -180931,11 +181626,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Traitors [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The Northumbria Mysteries [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180972,11 +181662,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "A Course Called Ireland [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Real Housewives of Orange County [L] (2006)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -181099,11 +181784,6 @@ const CATALOG_DATA = [
     "t": "Por Você (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Estado de Fúria [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Verdade Oculta (2025)",
@@ -183291,11 +183971,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Harry Potter: Bruxos da Confeitaria",
-    "cat": "SÉRIES",
-    "tp": "Séries | HBO Max"
-  },
-  {
     "t": "Os Altruístas (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
@@ -183646,11 +184321,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "PSYREN (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Crunchyroll"
-  },
-  {
     "t": "TAMED (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Series | Dorama"
@@ -183716,17 +184386,7 @@ const CATALOG_DATA = [
     "tp": "Series | Dorama"
   },
   {
-    "t": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "The World's Strongest Witch (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Cold Sato-san is Only Sweet to Me (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183784,11 +184444,6 @@ const CATALOG_DATA = [
     "t": "Murder in a Small Town (2024) (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Red River (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "The Exiled Heavy Knight Knows How to Game the System (2026) [L] (2026)",
@@ -184844,11 +185499,6 @@ const CATALOG_DATA = [
     "t": "1670 (2023) (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Ultraman Teo (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Blue Skies (2026) [L] (2026)",
@@ -231516,11 +232166,6 @@ const CATALOG_DATA = [
     "tp": "Séries | HBO Max"
   },
   {
-    "t": "JoJo's Bizarre Adventure (2012)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Inimigo Íntimo (2018)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -237941,7 +238586,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Supernatural",
+    "t": "Supernatural (2005)",
     "cat": "SÉRIES",
     "tp": "Séries | Netflix"
   },
@@ -255896,73 +256541,63 @@ const CATALOG_DATA = [
     "tp": "24H INFANTIS/DESENHOS"
   },
   {
-    "t": "17:00 - HULL CITY X TOTTENHAM [1]",
+    "t": "13:00 - AL-FAYHA X AL-NASSR [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "17:00 - HULL CITY X TOTTENHAM [2]",
+    "t": "13:00 - AL-FAYHA X AL-NASSR [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "17:15 - BENFICA X SC BRAGA [1]",
+    "t": "13:00 - PSG X MAMELODI SUNDOWNS [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "17:15 - BENFICA X SC BRAGA [2]",
+    "t": "13:00 - PSG X MAMELODI SUNDOWNS [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "14:00 - GAZIANTEP X BESIKTAS [1]",
+    "t": "17:00 - AROSA SC X ATLÉTICO DE MADRID [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "14:00 - GAZIANTEP X BESIKTAS [2]",
+    "t": "17:00 - AROSA SC X ATLÉTICO DE MADRID [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "14:30 - ATALANTA X GENOA [1]",
+    "t": "17:00 - BAYERN DE MUNIQUE (F) X BARCELONA (F) [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "14:30 - ATALANTA X GENOA [2]",
+    "t": "17:00 - BAYERN DE MUNIQUE (F) X BARCELONA (F) [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "16:45 - JUVENTUS X MONZA [1]",
+    "t": "17:00 - LIVERPOOL X BOURNEMOUTH [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "16:45 - JUVENTUS X MONZA [2]",
+    "t": "17:00 - LIVERPOOL X BOURNEMOUTH [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "17:00 - ESPANYOL X CELTA DE VIGO [1]",
+    "t": "17:00 - ROMA (F) X REAL MADRID (F) [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   },
   {
-    "t": "17:00 - ESPANYOL X CELTA DE VIGO [2]",
+    "t": "17:00 - ROMA (F) X REAL MADRID (F) [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
-  },
-  {
-    "t": "21:00 - OREGON STATE X MARSHALL [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
-  },
-  {
-    "t": "21:00 - OREGON STATE X MARSHALL [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (14/12)"
+    "tp": "JOGOS DO DIA (16/12)"
   }
 ];
