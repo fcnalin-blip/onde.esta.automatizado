@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "21/12/2026";
+const CATALOG_UPDATED = "22/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -180511,9 +180511,294 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
+    "t": "Maspalomas [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Jayeshbhai Jordaar [L] (2022)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "George Michael: The Faith Tour [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Bouma [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The New Guard [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Spinned [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Quando Barulho É Barulho Demais (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2023"
+  },
+  {
+    "t": "Quando Barulho É Barulho Demais (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Quando Barulho É Barulho Demais (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Quando Barulho É Barulho Demais (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "Na Mão do Palhaço (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Na Mão do Palhaço (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Na Mão do Palhaço (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
+  },
+  {
+    "t": "Kleks Academy 2 [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Maldito Modigliani [L] (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Quem é Reinaldo? (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2023"
+  },
+  {
+    "t": "Quem é Reinaldo? (2023)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Kamen Rider Agito: Guerra Paranormal [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Pai Fora de Compasso (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "Pai Fora de Compasso (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Família"
+  },
+  {
+    "t": "Pai Fora de Compasso (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Pai Fora de Compasso (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Música"
+  },
+  {
+    "t": "Pai Fora de Compasso [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Mãe dos Apóstolos (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Duas Estações, Dois Desconhecidos [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Mãe dos Apóstolos [L] (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "As Noites Antes do Natal (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Segure Minha Mão (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Segure Minha Mão (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "Segure Minha Mão (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "Segure Minha Mão [L] (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Mirage of a Dream [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Marcha das Onças (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Marcha das Onças (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Glasses [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Club Kid [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Reality Shows"
+  },
+  {
+    "t": "Tyler Perry's Ruthless (2020)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "The Promise: Finding My Mother's Killer [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Cars That Changed History [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "A História Não Contada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Surviving Alaska: Women of the Wild [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Aoashi [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Last Week Tonight with John Oliver [L] (2014)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Vídeos Paranormais [L] (2019)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Only Murders in the Building (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Star Plus"
+  },
+  {
+    "t": "Catfish Murders [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "60 Minutes [L] (1968)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Battle Spirits [Re] ZEKKAI NO KU [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Noivado Real (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Doramas"
+  },
+  {
+    "t": "Eternally Yours (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Great Hotels Through Time [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Por Você (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Globo"
+  },
+  {
+    "t": "Mock the Week [L] (2005)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "The Young and the Restless [L] (1973)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
   },
   {
     "t": "Liao Zhai [L] (2026)",
@@ -180521,12 +180806,17 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Unreported World [L] (2000)",
+    "t": "PSYREN (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Young and the Restless [L] (1973)",
+    "t": "The Killings at Parrish Station (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Unreported World [L] (2000)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180581,11 +180871,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Surviving Alaska: Women of the Wild [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Match of the Day [L] (1964)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180602,11 +180887,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Kevin McCloud's Classic Car Road Trips [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Cars That Changed History [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180746,11 +181026,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Diversas"
   },
   {
-    "t": "Aoashi [L] (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Uncle's Obsession with Cute Things (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180836,11 +181111,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "A História Não Contada [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "CIA [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180864,11 +181134,6 @@ const CATALOG_DATA = [
     "t": "As a Reincarnated Aristocrat Ill Use My Appraisal Skill to Rise in the World [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
   },
   {
     "t": "OJ's Accomplice [L] (2026)",
@@ -180904,16 +181169,6 @@ const CATALOG_DATA = [
     "t": "A Night in with Sally Lindsay [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
-    "t": "Por Você (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Globo"
   },
   {
     "t": "Ben-Hur: A Série (2026)",
@@ -181691,11 +181946,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Tyler Perry's Ruthless (2020)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
     "t": "Abbott Elementary [L] (2021)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -181731,11 +181981,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Entre Fãs - Com Tiago Abravanel (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Reality Shows"
-  },
-  {
     "t": "A Noiva da Presilha Dourada [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -181744,11 +181989,6 @@ const CATALOG_DATA = [
     "t": "The Party [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Only Murders in the Building (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Star Plus"
   },
   {
     "t": "Strike (2026)",
@@ -182002,11 +182242,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Delegado (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
-    "t": "Eternally Yours (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
   },
@@ -182346,11 +182581,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Last Week Tonight with John Oliver [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Marshals: Uma História de Yellowstone (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Paramount"
@@ -182676,11 +182906,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Battle Spirits [Re] ZEKKAI NO KU [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "My Ex's Wedding [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182726,16 +182951,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Vídeos Paranormais [L] (2019)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Catfish Murders [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "4 Mulheres e 1 Marido [L] (2010)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182757,11 +182972,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Global Eye [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "60 Minutes [L] (1968)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182821,11 +183031,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Great Hotels Through Time [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Salário Mínimo [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182854,11 +183059,6 @@ const CATALOG_DATA = [
     "t": "Uma Babá Milionária (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Mock the Week [L] (2005)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Loquinha (2026)",
@@ -186034,11 +186234,6 @@ const CATALOG_DATA = [
     "t": "Amor Doce Amor (2026) (2026)",
     "cat": "SÉRIES",
     "tp": "Series | Dorama"
-  },
-  {
-    "t": "PSYREN (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Entre os Nossos Passos (2026) (2026)",
@@ -193862,11 +194057,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Your Love So Invincible (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Doramas"
-  },
-  {
-    "t": "Noivado Real (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Doramas"
   },
@@ -258036,63 +258226,23 @@ const CATALOG_DATA = [
     "tp": "24H INFANTIS/DESENHOS"
   },
   {
-    "t": "11:45 - AL-RIYADH X AL-HILAL [1]",
+    "t": "15:45 - SC BRAGA X VISEU [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
+    "tp": "JOGOS DO DIA (22/12)"
   },
   {
-    "t": "11:45 - AL-RIYADH X AL-HILAL [2]",
+    "t": "15:45 - SC BRAGA X VISEU [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
+    "tp": "JOGOS DO DIA (22/12)"
   },
   {
-    "t": "14:00 - AL-ITTIHAD X AL-SHABAB [1]",
+    "t": "17:45 - SPORTING CP X ESTORIL [1]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
+    "tp": "JOGOS DO DIA (22/12)"
   },
   {
-    "t": "14:00 - AL-ITTIHAD X AL-SHABAB [2]",
+    "t": "17:45 - SPORTING CP X ESTORIL [2]",
     "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "14:00 - TRABZONSPOR X KOCAELISPOR [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "14:00 - TRABZONSPOR X KOCAELISPOR [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "15:45 - RIO AVE X BENFICA [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "15:45 - RIO AVE X BENFICA [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "17:00 - CHELSEA X ASTON VILLA [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "17:00 - CHELSEA X ASTON VILLA [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "17:45 - FAMALICÃO X FC PORTO [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
-  },
-  {
-    "t": "17:45 - FAMALICÃO X FC PORTO [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (21/12)"
+    "tp": "JOGOS DO DIA (22/12)"
   }
 ];
