@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "22/12/2026";
+const CATALOG_UPDATED = "23/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -11051,9 +11051,14 @@ const CATALOG_DATA = [
     "tp": "Filmes | Thriller"
   },
   {
-    "t": "O Túnel",
+    "t": "O Túnel (2019)",
     "cat": "FILMES",
     "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "O Túnel (2019)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
   },
   {
     "t": "Um Dia na Disney",
@@ -41411,9 +41416,14 @@ const CATALOG_DATA = [
     "tp": "Filmes | Ação"
   },
   {
-    "t": "Bumblebee",
+    "t": "Bumblebee (2018)",
     "cat": "FILMES",
     "tp": "Filmes | Ação"
+  },
+  {
+    "t": "Bumblebee (2018)",
+    "cat": "FILMES",
+    "tp": "Filmes | Aventura"
   },
   {
     "t": "X-Men Origens: Wolverine",
@@ -168526,7 +168536,7 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
-    "t": "Ebenezer e os Fantasmas do Natal (2026)",
+    "t": "Ebenezer e os Fantasmas do Natal - QUALIDADE CINEMA (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Cinema/Baixa qualidade"
   },
@@ -179633,7 +179643,7 @@ const CATALOG_DATA = [
   {
     "t": "Vingadores: Doutor Destino - QUALIDADE CINEMA (2026)",
     "cat": "FILMES",
-    "tp": "TOP 10 DA SEMANA"
+    "tp": "Filmes | Cinema/Baixa qualidade"
   },
   {
     "t": "Roubo pelos Mares 2 (2026)",
@@ -180846,9 +180856,284 @@ const CATALOG_DATA = [
     "tp": "Filmes | Cinema/Baixa qualidade"
   },
   {
+    "t": "Beliath (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Beliath (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Beliath (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Abel Ernest Tembo's Suspect (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Abel Ernest Tembo's Suspect (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
+  },
+  {
+    "t": "Abel Ernest Tembo's Suspect (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Crime"
+  },
+  {
+    "t": "Abel Ernest Tembo's Suspect (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "A Prayer for the Dying (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "A Prayer for the Dying (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "A Prayer for the Dying (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "A Ghost at Gilmore House (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "A Ghost at Gilmore House (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Mistério"
+  },
+  {
+    "t": "A Ghost at Gilmore House (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Elsinore - QUALIDADE CINEMA (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Cinema/Baixa qualidade"
+  },
+  {
+    "t": "Enclausurada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Enclausurada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Enclausurada (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Terror"
+  },
+  {
+    "t": "Enclausurada [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Kangaroo: Uma Aventura na Austrália (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2025"
+  },
+  {
+    "t": "Kangaroo: Uma Aventura na Austrália (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Família"
+  },
+  {
+    "t": "Kangaroo: Uma Aventura na Austrália (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Kangaroo: Uma Aventura na Austrália [L] (2025)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Praia Formosa (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2024"
+  },
+  {
+    "t": "Praia Formosa (2024)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "The Son of Revenge – The Story of Kalevala (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "The Son of Revenge – The Story of Kalevala (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "The Son of Revenge – The Story of Kalevala (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
+  },
+  {
+    "t": "Se Eu Fosse Você 3 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Se Eu Fosse Você 3 (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Black Clover (2017)",
+    "cat": "SÉRIES",
+    "tp": "TOP 10 DA SEMANA"
+  },
+  {
+    "t": "A Tale of the Secret Saint (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Romelia War Chronicle (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "I'm Dating a Dark Summoner [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Love Island Australia [L] (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Cold Sato-san is Only Sweet to Me (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Super Psychic Policeman Chojo (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "So What's Wrong with Getting Reborn as a Goblin? (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Boulet Brothers' Dragula [L] (2016)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Snapped: Killer Moms [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "A Returners Magic Should Be Special [L] (2023)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Promise: Finding My Mother's Killer [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "NCIS: New York (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "The Real Housewives of Potomac [L] (2016)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Timberlake [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Panorama BBC [L] (1953)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Noturno (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Stick (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Bad Monkey (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Apple TV Plus"
+  },
+  {
+    "t": "Ice Airport Alaska [L] (2020)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Harry Potter: Bruxos da Confeitaria",
+    "cat": "SÉRIES",
+    "tp": "Séries | HBO Max"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Garfield (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Paramount"
+  },
+  {
+    "t": "Garfield [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
   },
   {
     "t": "DARK MACHINE THE ANIMATION [L] (2026)",
@@ -180881,17 +181166,7 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Black Clover (2017)",
-    "cat": "SÉRIES",
-    "tp": "TOP 10 DA SEMANA"
-  },
-  {
     "t": "A Noiva da Presilha Dourada [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Garfield [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -180904,11 +181179,6 @@ const CATALOG_DATA = [
     "t": "Tyler Perry's Ruthless (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
-  },
-  {
-    "t": "The Promise: Finding My Mother's Killer [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Cars That Changed History [L] (2026)",
@@ -180971,11 +181241,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Diversas"
   },
   {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
     "t": "Great Hotels Through Time [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -180989,11 +181254,6 @@ const CATALOG_DATA = [
     "t": "Mock the Week [L] (2005)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
   },
   {
     "t": "The Young and the Restless [L] (1973)",
@@ -181092,11 +181352,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Fair City [L] (1989)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "A Tale of the Secret Saint (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -181332,11 +181587,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "OJ's Accomplice [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Super Psychic Policeman Chojo (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -181766,16 +182016,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Noturno (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
-    "t": "Timberlake [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Florescer na Escuridão (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Diversas"
@@ -181887,11 +182127,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Sheriff Country [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Love Island Australia [L] (2018)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182066,11 +182301,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Bad Monkey (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
     "t": "Maxton Hall - O mundo entre nós (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
@@ -182081,27 +182311,12 @@ const CATALOG_DATA = [
     "tp": "Séries | Globoplay"
   },
   {
-    "t": "Stick (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Apple TV Plus"
-  },
-  {
     "t": "Red River (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
   {
     "t": "The Real Housewives of Orange County [L] (2006)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Cold Sato-san is Only Sweet to Me (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182119,11 +182334,6 @@ const CATALOG_DATA = [
     "t": "Universal Basic Guys [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Harry Potter: Bruxos da Confeitaria",
-    "cat": "SÉRIES",
-    "tp": "Séries | HBO Max"
   },
   {
     "t": "The Daily Show com Trevor Noah [L] (1996)",
@@ -182681,11 +182891,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "I'm Dating a Dark Summoner [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "The Challenge [L] (1998)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182706,11 +182911,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "A Returners Magic Should Be Special [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "NCIS: Investigação Naval [L] (2003)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182724,11 +182924,6 @@ const CATALOG_DATA = [
     "t": "Confinada [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "NCIS: New York (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
   },
   {
     "t": "Reincarnated as a Sword [L] (2022)",
@@ -183046,11 +183241,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Real Housewives of Potomac [L] (2016)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Escaping Idi Amin [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183121,11 +183311,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Snapped: Killer Moms [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "A Hora do Diabo (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
@@ -183147,11 +183332,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "This City Is Ours [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "So What's Wrong with Getting Reborn as a Goblin? (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -185956,11 +186136,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Panorama BBC [L] (1953)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Arcanjo Renegado (2020)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
@@ -186601,11 +186776,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Ice Airport Alaska [L] (2020)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "O Assassinato do Galo do Ouro [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -186849,11 +187019,6 @@ const CATALOG_DATA = [
     "t": "Doctor X: Mafia in White (2026) (2026)",
     "cat": "SÉRIES",
     "tp": "Series | Dorama"
-  },
-  {
-    "t": "Romelia War Chronicle (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Vertex Force (2026) [L] (2026)",
@@ -258384,25 +258549,5 @@ const CATALOG_DATA = [
     "t": "Zé Coleta",
     "cat": "CANAIS",
     "tp": "24H INFANTIS/DESENHOS"
-  },
-  {
-    "t": "15:45 - SC BRAGA X VISEU [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (22/12)"
-  },
-  {
-    "t": "15:45 - SC BRAGA X VISEU [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (22/12)"
-  },
-  {
-    "t": "17:45 - SPORTING CP X ESTORIL [1]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (22/12)"
-  },
-  {
-    "t": "17:45 - SPORTING CP X ESTORIL [2]",
-    "cat": "CANAIS",
-    "tp": "JOGOS DO DIA (22/12)"
   }
 ];
