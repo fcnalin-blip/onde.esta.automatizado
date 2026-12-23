@@ -11081,9 +11081,14 @@ const CATALOG_DATA = [
     "tp": "Filmes | Drama"
   },
   {
-    "t": "Legado de Mentiras",
+    "t": "Legado de Mentiras (2020)",
     "cat": "FILMES",
     "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Legado de Mentiras (2020)",
+    "cat": "FILMES",
+    "tp": "Filmes | Ação"
   },
   {
     "t": "Hush: A Morte Ouve",
@@ -148246,11 +148251,6 @@ const CATALOG_DATA = [
     "tp": "Filmes | Legendados"
   },
   {
-    "t": "The Son of Revenge – The Story of Kalevala [L] (2026)",
-    "cat": "FILMES",
-    "tp": "Filmes | Legendados"
-  },
-  {
     "t": "I Killed Him in My Sleep [L] (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Legendados"
@@ -177508,7 +177508,22 @@ const CATALOG_DATA = [
   {
     "t": "As Novas Desventuras de Cliff Booth (2026)",
     "cat": "FILMES",
-    "tp": "Filmes | Cinema/Baixa qualidade"
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "As Novas Desventuras de Cliff Booth (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "As Novas Desventuras de Cliff Booth (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "As Novas Desventuras de Cliff Booth (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
   },
   {
     "t": "Consequências Paralelas (2026)",
@@ -180976,21 +180991,6 @@ const CATALOG_DATA = [
     "tp": "Filmes | Drama"
   },
   {
-    "t": "The Son of Revenge – The Story of Kalevala (2026)",
-    "cat": "FILMES",
-    "tp": "Filmes | Lançamentos 2026"
-  },
-  {
-    "t": "The Son of Revenge – The Story of Kalevala (2026)",
-    "cat": "FILMES",
-    "tp": "Filmes | Drama"
-  },
-  {
-    "t": "The Son of Revenge – The Story of Kalevala (2026)",
-    "cat": "FILMES",
-    "tp": "Filmes | Ação"
-  },
-  {
     "t": "Se Eu Fosse Você 3 (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Lançamentos 2026"
@@ -181001,9 +181001,209 @@ const CATALOG_DATA = [
     "tp": "Filmes | Comédia"
   },
   {
+    "t": "Fé em Cena (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Fé em Cena (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Música"
+  },
+  {
+    "t": "Feliz Natal, Sr. Plankton (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Feliz Natal, Sr. Plankton (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Animação / Infantil"
+  },
+  {
+    "t": "Feliz Natal, Sr. Plankton (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Família"
+  },
+  {
+    "t": "Feliz Natal, Sr. Plankton (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "As Novas Desventuras de Cliff Booth [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Dando o Troco (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Dando o Troco (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Dando o Troco (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "Dando o Troco [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Escrito e Dirigido por Quentin Tarantino (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Escrito e Dirigido por Quentin Tarantino (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Trauma or, Monsters All [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "The Amityville Halloween Lost Tape 2 [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "No Táxi do Jack (2021)",
+    "cat": "FILMES",
+    "tp": "Filmes | Drama"
+  },
+  {
+    "t": "O Filme Justifica os Meios (2021)",
+    "cat": "FILMES",
+    "tp": "Filmes | Documentários"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "It's Just Business [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Monsters: The Truth Behind the Myths [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Lutando pelo Meu Caminho [L] (2017)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Mahou Shoujo Tokushusen Asuka [L] (2019)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Black Clover [L] (2017)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Traffic Cops: Pursuit Squad One [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Sasaki and Peeps [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Murder: Suspect No.1 [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Made in Chelsea [L] (2011)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Spice and Wolf (2008)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Nove às Seis (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "The Detective Is Already Dead [L] (2021)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Home Town Takeover Canada [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Shinji: Double Shuffle [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Parede de Gelo (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Netflix"
+  },
+  {
+    "t": "Vertex Force (2026) [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Promise: Finding My Mother's Killer [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Reincarnated as a Sword [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Universal Basic Guys [L] (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Late Night Law [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Os Simpsons (1989)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Disney Plus"
+  },
+  {
+    "t": "Beast Games (2024)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Black Clover (2017)",
@@ -181062,11 +181262,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "A Returners Magic Should Be Special [L] (2023)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Promise: Finding My Mother's Killer [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -181144,11 +181339,6 @@ const CATALOG_DATA = [
     "t": "SQUALL [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Black Clover [L] (2017)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Os Simpsons [L] (1989)",
@@ -181401,11 +181591,6 @@ const CATALOG_DATA = [
     "tp": "Séries | HBO Max"
   },
   {
-    "t": "Sasaki and Peeps [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Blue Planet III [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -181422,11 +181607,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Hammer and Bolter [L] (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Monsters: The Truth Behind the Myths [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -181976,11 +182156,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
@@ -182091,11 +182266,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Nove às Seis (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Diversas"
-  },
-  {
     "t": "Fire Country [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182201,11 +182371,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Detective Is Already Dead [L] (2021)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Gogglebox [L] (2013)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182241,11 +182406,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "It's Just Business [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "Signal [L] (2016)",
     "cat": "SÉRIES",
     "tp": "TOP 10 DA SEMANA"
@@ -182254,11 +182414,6 @@ const CATALOG_DATA = [
     "t": "Chicago Med: Atendimento de Emergência (2015)",
     "cat": "SÉRIES",
     "tp": "Séries | Amazon Prime Vídeo"
-  },
-  {
-    "t": "Shinji: Double Shuffle [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Aeroporto: Área Restrita (2017)",
@@ -182284,11 +182439,6 @@ const CATALOG_DATA = [
     "t": "MasterChef Canada [L] (2014)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Beast Games (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Amazon Prime Vídeo"
   },
   {
     "t": "Late Night with Seth Meyers [L] (2014)",
@@ -182327,11 +182477,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "The Tonight Show com Jimmy Fallon [L] (2014)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Universal Basic Guys [L] (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182389,11 +182534,6 @@ const CATALOG_DATA = [
     "t": "This Old House [L] (1979)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Os Simpsons (1989)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Disney Plus"
   },
   {
     "t": "Murder on Trial [L] (2025)",
@@ -182926,11 +183066,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Reincarnated as a Sword [L] (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
-  },
-  {
     "t": "Onde Está a Wanda?",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
@@ -183052,11 +183187,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Paris Has Fallen [L] (2024)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Home Town Takeover Canada [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183261,11 +183391,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Traffic Cops: Pursuit Squad One [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "My Ex's Wedding [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183354,11 +183479,6 @@ const CATALOG_DATA = [
     "t": "Pérola Negra (1998)",
     "cat": "SÉRIES",
     "tp": "Séries | +SBT"
-  },
-  {
-    "t": "Late Night Law [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Dead Ahead [L] (2025)",
@@ -186611,11 +186731,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Amazon Prime Vídeo"
   },
   {
-    "t": "Parede de Gelo (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Netflix"
-  },
-  {
     "t": "RJ Decker Investigador Privado (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -186717,11 +186832,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Make Some Noise [L] (2022)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Made in Chelsea [L] (2011)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -187019,11 +187129,6 @@ const CATALOG_DATA = [
     "t": "Doctor X: Mafia in White (2026) (2026)",
     "cat": "SÉRIES",
     "tp": "Series | Dorama"
-  },
-  {
-    "t": "Vertex Force (2026) [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Magical Explorer (2026) [L] (2026)",
