@@ -1,4 +1,4 @@
-const CATALOG_UPDATED = "23/12/2026";
+const CATALOG_UPDATED = "24/12/2026";
 const CATALOG_DATA = [
   {
     "t": "Depravação [L]",
@@ -181086,9 +181086,114 @@ const CATALOG_DATA = [
     "tp": "Filmes | Documentários"
   },
   {
+    "t": "Mr. Wonderful [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Marlo [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "New Jersey Devil [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Scorpion (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Scorpion (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Thriller"
+  },
+  {
+    "t": "O Bosque Selvagem [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
+    "t": "Adhure Hum Adhure Tum (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Lançamentos 2026"
+  },
+  {
+    "t": "Adhure Hum Adhure Tum (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Comédia"
+  },
+  {
+    "t": "Adhure Hum Adhure Tum (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Romance"
+  },
+  {
+    "t": "Adhure Hum Adhure Tum [L] (2026)",
+    "cat": "FILMES",
+    "tp": "Filmes | Legendados"
+  },
+  {
     "t": "Tetra: Acreditar de Novo (2026)",
     "cat": "FILMES",
     "tp": "Filmes | Documentários"
+  },
+  {
+    "t": "Mahou Shoujo Tokushusen Asuka [L] (2019)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Animes"
+  },
+  {
+    "t": "Purple Dahlia (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Diversas"
+  },
+  {
+    "t": "Harlan Coben's Final Twist [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Voice Brasil (2012)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Disney Plus"
+  },
+  {
+    "t": "Sam Lovegrove: Race Mechanic [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Beyond the Gates [L] (2025)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "FBI (2018)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
+  },
+  {
+    "t": "Quem Ama Cuida (2026) (2026)",
+    "cat": "SÉRIES",
+    "tp": "Novelas | Gerais"
+  },
+  {
+    "t": "Make Some Noise [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "The Fall and Rise of Reggie Dinkins [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Lá na Minha Terra (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Globoplay"
   },
   {
     "t": "It's Just Business [L] (2026)",
@@ -181109,11 +181214,6 @@ const CATALOG_DATA = [
     "t": "Lutando pelo Meu Caminho [L] (2017)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Mahou Shoujo Tokushusen Asuka [L] (2019)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Animes"
   },
   {
     "t": "Black Clover [L] (2017)",
@@ -181296,11 +181396,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Apple TV Plus"
   },
   {
-    "t": "Quem Ama Cuida (2026) (2026)",
-    "cat": "SÉRIES",
-    "tp": "Novelas | Gerais"
-  },
-  {
     "t": "Bad Monkey (2024)",
     "cat": "SÉRIES",
     "tp": "Séries | Apple TV Plus"
@@ -181314,11 +181409,6 @@ const CATALOG_DATA = [
     "t": "Harry Potter: Bruxos da Confeitaria",
     "cat": "SÉRIES",
     "tp": "Séries | HBO Max"
-  },
-  {
-    "t": "Lá na Minha Terra (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
   },
   {
     "t": "Garfield (2026)",
@@ -181572,11 +181662,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "A&E After Dark [L] (2020)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Beyond the Gates [L] (2025)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -182361,11 +182446,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "The Voice Brasil (2012)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Disney Plus"
-  },
-  {
     "t": "The World's Strongest Witch (2026) [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -182537,11 +182617,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Murder on Trial [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "The Fall and Rise of Reggie Dinkins [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -183299,11 +183374,6 @@ const CATALOG_DATA = [
     "t": "Clara de O Outro Lado do Paraíso (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Globoplay"
-  },
-  {
-    "t": "Harlan Coben's Final Twist [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
   },
   {
     "t": "Help! We Bought A Village [L] (2022)",
@@ -186311,11 +186381,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Legendadas"
   },
   {
-    "t": "Sam Lovegrove: Race Mechanic [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "A Lista Terminal [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -186827,11 +186892,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Celebrity Weakest Link [L] (2025)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Make Some Noise [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
@@ -197274,11 +197334,6 @@ const CATALOG_DATA = [
     "t": "Watchmen (2019)",
     "cat": "SÉRIES",
     "tp": "Séries | HBO Max"
-  },
-  {
-    "t": "FBI (2018)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Globoplay"
   },
   {
     "t": "Origem (2022)",
