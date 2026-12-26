@@ -181661,6 +181661,21 @@ const CATALOG_DATA = [
     "tp": "Filmes | Documentários"
   },
   {
+    "t": "Amy e Tammy: Irmãs Contra o Peso [L] (2020)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Bobby Flay: Ameaça Tripla [L] (2022)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
+    "t": "Tall Tales & Murder [L] (2026)",
+    "cat": "SÉRIES",
+    "tp": "Séries | Legendadas"
+  },
+  {
     "t": "The Iceblade Sorcerer Shall Rule the World [L] (2023)",
     "cat": "SÉRIES",
     "tp": "Séries | Animes"
@@ -183866,11 +183881,6 @@ const CATALOG_DATA = [
     "tp": "Séries | Netflix"
   },
   {
-    "t": "Amy e Tammy: Irmãs Contra o Peso [L] (2020)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
     "t": "You Should Be The One To Come Kiss Me [L] (2026)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
@@ -183892,11 +183902,6 @@ const CATALOG_DATA = [
   },
   {
     "t": "Amor, Doce Amor [L] (2026)",
-    "cat": "SÉRIES",
-    "tp": "Séries | Legendadas"
-  },
-  {
-    "t": "Bobby Flay: Ameaça Tripla [L] (2022)",
     "cat": "SÉRIES",
     "tp": "Séries | Legendadas"
   },
